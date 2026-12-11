@@ -1,0 +1,14 @@
+[project]
+name = "tc-sql-shoppy"
+version = "0.1.0"
+requires-python = ">=3.13,<3.14"
+
+dependencies = [
+    "db-dtypes",
+    "faker",
+    "google-cloud-bigquery",
+    "ipykernel",
+    "pandas==2.3.3",
+    "pyarrow",
+    "pydata-google-auth",
+]
