@@ -2,9 +2,9 @@
 
 Este registro no cuenta para la nota. Sirve para ver dónde vais solos y dónde os apoyáis. Si no habéis usado IA en una parte, dejad el nivel en 0: también es un dato útil.
 
-**Grupo:** (nombres)
+**Grupo (individual):** (Andrea)
 
-**Herramientas usadas:** (ChatGPT, Claude, Gemini, Copilot, el asistente de BigQuery... o ninguna)
+**Herramientas usadas:** (ChatGPT)
 
 > El repositorio es público: no pongáis datos personales, IDs de proyecto ni contraseñas en los prompts que copiéis aquí.
 
@@ -14,7 +14,7 @@ Niveles: **0** sin IA · **1** consulta puntual, el trabajo es nuestro · **2** 
 
 | Parte | Quién la ha llevado | Nivel de IA (0-3) | Nº de prompts | ¿Lo podríais repetir sin IA? (sí / en parte / no) |
 |---|---|---|---|---|
-| I · Murder Mystery | | | | |
+| I · Murder Mystery | Andrea | Pendiente de revisión | Pendiente de recuento | Pendiente de autoevaluación |
 | II · Diseño del modelo | | | | |
 | II · Esquema SQL | | | | |
 | II · Datos sintéticos y tests | | | | |
@@ -22,7 +22,17 @@ Niveles: **0** sin IA · **1** consulta puntual, el trabajo es nuestro · **2** 
 
 ## Registro de prompts
 
-Copiad este bloque por cada prompt que haya influido en vuestro trabajo.
+### Parte I · Murder Mystery
+
+- **Objetivo:** Resolver el caso de Murder Mystery mediante SQL, aplicando los conocimientos adquiridos durante el curso.
+
+- **Uso de IA:** He utilizado ChatGPT como herramienta de apoyo para estructurar la investigación, desarrollar las consultas SQL y comprender el funcionamiento de determinadas instrucciones.
+
+- **Trabajo personal:** Organización del proyecto, gestión del repositorio, implementación de las consultas en el notebook, ejecución y revisión de los resultados.
+
+- **Comprobación:** Ejecución de las consultas y validación de los dos culpables mediante la función proporcionada por el profesor.
+
+- **Decisión propia:** Completar tanto los ejercicios obligatorios como los voluntarios para ampliar mis conocimientos de SQL.
 
 ### Parte X · Prompt 1
 
