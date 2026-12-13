@@ -12,13 +12,14 @@ Este registro no cuenta para la nota. Sirve para ver dónde vais solos y dónde 
 
 Niveles: **0** sin IA · **1** consulta puntual, el trabajo es nuestro · **2** la IA escribe partes y las adaptamos · **3** casi todo lo escribe la IA
 
-| Parte | Quién la ha llevado | Nivel de IA (0-3) | Nº de prompts | ¿Lo podríais repetir sin IA? (sí / en parte / no) |
+| Parte | Quién la ha llevado | Nivel de IA (0-3) | Nº de prompts | ¿Lo podrías repetir sin IA? |
 |---|---|---|---|---|
-| I · Murder Mystery | Andrea | Pendiente de revisión | Pendiente de recuento | Pendiente de autoevaluación |
-| II · Diseño del modelo | Andrea | Pendiente de revisión | Pendiente de recuento | Pendiente de autoevaluación |
-| II · Esquema SQL | Andrea | Pendiente de revisión | Pendiente de recuento | Pendiente de autoevaluación |
-| II · Datos sintéticos y tests | Andrea | Pendiente de revisión | Pendiente de recuento | Pendiente de autoevaluación |
-| III · BigQuery | | | | |
+| I · Murder Mystery | Andrea | 2 | No contabilizado | En parte |
+| II · Diseño del modelo | Andrea | 2 | No contabilizado | En parte |
+| II · Esquema SQL | Andrea | 2 | No contabilizado | En parte |
+| II · Datos sintéticos y tests | Andrea | 2 | No contabilizado | En parte |
+| III · BigQuery | Andrea | 2 | No contabilizado | En parte |
+El número exacto de prompts no se ha contabilizado, debido a que la asistencia se ha desarrollado mediante una conversación continuada, incluyendo consultas, capturas de pantalla, explicaciones y resolución de errores.
 
 ## Registro de prompts
 
@@ -64,3 +65,36 @@ Niveles: **0** sin IA · **1** consulta puntual, el trabajo es nuestro · **2** 
 - **Trabajo personal:** Implementación y ejecución del código, revisión de resultados y corrección de los problemas detectados.
 - **Comprobación:** Los doce tests de calidad devuelven cero errores. También se ha comprobado el funcionamiento de los índices.
 - **Decisión propia:** Completar los ejercicios voluntarios para ampliar los conocimientos sobre bases de datos.
+### Parte III · Configuración de BigQuery
+
+- **Objetivo:** Configurar un entorno de análisis de datos en Google BigQuery.
+- **Uso de IA:** Orientación paso a paso para crear el proyecto, configurar el dataset, instalar las dependencias y establecer la conexión desde Python.
+- **Trabajo personal:** Configuración del proyecto, autenticación y ejecución del notebook.
+- **Comprobación:** Conexión correcta con BigQuery en la región EU.
+
+### Parte III · Tablas, vistas y consultas
+
+- **Objetivo:** Trasladar la base de datos de Shoppy a BigQuery y desarrollar consultas de negocio.
+- **Uso de IA:** Generación de gran parte del código SQL y Python, explicación de las consultas y ayuda en la interpretación de resultados.
+- **Trabajo personal:** Creación de los archivos, implementación del código, ejecución de las consultas y comprobación de los resultados.
+- **Comprobación:** Cuatro tablas, tres vistas, cinco consultas de negocio y once tests de calidad sin incidencias.
+
+### Parte III · Ejercicios voluntarios
+
+- **Objetivo:** Ampliar el trabajo mediante Murder Mystery en BigQuery y técnicas de optimización.
+- **Uso de IA:** Generación de consultas SQL, explicación del particionado y clustering y apoyo en la comparación de costes.
+- **Trabajo personal:** Implementación y ejecución de los ejercicios y revisión de las salidas obtenidas.
+- **Comprobación:** Identificación de los responsables del caso ficticio y reducción estimada del 93,75 % de los datos procesados en la consulta sobre la tabla particionada.
+
+### Documentación y gestión del proyecto
+
+- **Uso de IA:** Apoyo en la redacción del README, organización del repositorio, gestión de ramas, commits, Pull Requests y resolución de problemas técnicos.
+- **Trabajo personal:** Ejecución de los comandos y gestión de los archivos y del repositorio.
+
+### Balance del uso de inteligencia artificial
+
+Se ha utilizado ChatGPT como herramienta de aprendizaje y asistencia durante las tres partes del proyecto, incluyendo la generación de código y la resolución de problemas técnicos.
+
+La asistencia ha sido amplia, especialmente en la elaboración del código SQL y Python. El trabajo de implementación, configuración y ejecución se ha realizado desde el entorno de desarrollo local, comprobando los resultados obtenidos.
+
+El uso de IA ha permitido avanzar en la comprensión de las bases de datos relacionales, las consultas SQL, los controles de calidad y los entornos de análisis en la nube.
