@@ -150,7 +150,7 @@ La ejecución completa recrea tablas y carga datos, por lo que requiere permisos
 | Modalidad | BigQuery Sandbox |
 | Autenticación | Cuenta de usuario de Google |
 
-Los permisos del profesorado están pendientes de confirmar.
+Los permisos del profesorado se han concedido correctamente el 14 de diciembre de 2026 mediante los roles BigQuery Data Viewer y BigQuery Job User.
 
 Las credenciales de autenticación no se incluyen en el repositorio.
 
