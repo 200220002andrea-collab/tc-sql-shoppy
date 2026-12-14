@@ -18,12 +18,14 @@ La creación de tablas, la carga de datos y la ejecución de consultas se han re
 
 El proyecto ha sido desarrollado individualmente.
 
-Para facilitar la revisión del profesorado, se asignarán los siguientes roles:
+El 14 de diciembre de 2026 se han concedido al profesorado los siguientes roles mediante IAM:
 
 - BigQuery Data Viewer.
 - BigQuery Job User.
 
-Estado: pendiente de confirmar el correo electrónico del profesorado y conceder los permisos.
+Estos permisos permiten visualizar los datos y ejecutar consultas sin conceder permisos de administración ni edición.
+
+Estado: permisos concedidos correctamente.
 
 ## Seguridad
 
